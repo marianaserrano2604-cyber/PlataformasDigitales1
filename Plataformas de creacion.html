@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas de Creación de Contenido e Interactividad</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header{
+            background-color: #7b2cbf;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        main{
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section{
+            background-color: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #7b2cbf;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5rem;
+        }
+
+        p{
+            text-align: justify;
+        }
+
+        ul{
+            padding-left: 1.5rem;
+        }
+
+        li{
+            margin-bottom: 0.8rem;
+        }
+
+        .imagenes-contenedor{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .imagen-item{
+            text-align: center;
+        }
+
+        .imagen-item img{
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .imagen-item p{
+            margin-top: 0.5rem;
+            font-weight: bold;
+        }
+
+        .ejemplo{
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .ejemplo:last-child{
+            border-bottom: none;
+        }
+
+        .ejemplo-contenido{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .ejemplo-texto{
+            flex: 1 1 400px;
+        }
+
+        .ejemplo-imagen{
+            flex: 1 1 300px;
+        }
+
+        .ejemplo-imagen img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        footer{
+            background-color: #7b2cbf;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>Plataformas de Creación de Contenido e Interactividad</h1>
+
+    <p>Herramientas digitales para crear, compartir e interactuar en internet</p>
+
+</header>
+
+<main>
+
+    <!-- Definición -->
+    <section>
+
+        <h2>¿Qué son las plataformas de creación de contenido e interactividad?</h2>
+
+        <p>
+            Las plataformas de creación de contenido e interactividad son herramientas digitales que permiten a los usuarios crear, editar, compartir y consumir contenido multimedia como videos, imágenes, transmisiones en vivo, publicaciones y videojuegos. También facilitan la interacción entre usuarios mediante comentarios, chats, reacciones y colaboraciones en línea.
+        </p>
+
+    </section>
+
+    <!-- Características -->
+    <section>
+
+        <h2>Características principales</h2>
+
+        <ul>
+
+            <li><strong>Creación multimedia:</strong> Permiten crear videos, imágenes, transmisiones y publicaciones.</li>
+
+            <li><strong>Interactividad:</strong> Los usuarios pueden comentar, reaccionar y compartir contenido.</li>
+
+            <li><strong>Accesibilidad:</strong> Funcionan desde computadoras y dispositivos móviles.</li>
+
+            <li><strong>Personalización:</strong> Cada usuario puede diseñar su perfil y contenido.</li>
+
+            <li><strong>Conexión global:</strong> Facilitan la comunicación entre personas de todo el mundo.</li>
+
+            <li><strong>Actualización constante:</strong> Incorporan nuevas funciones y herramientas digitales.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Imágenes -->
+    <section>
+
+        <h2>Imágenes sobre el tema</h2>
+
+        <div class="imagenes-contenedor">
+
+            <div class="imagen-item">
+                <img src="https://cdn.pixabay.com/photo/2016/11/29/06/15/adult-1868750_1280.jpg" alt="Creación de contenido">
+                <p>Creación digital</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://cdn.pixabay.com/photo/2015/01/09/11/11/startup-594091_1280.jpg" alt="Interacción digital">
+                <p>Interactividad</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://cdn.pixabay.com/photo/2016/03/27/22/16/social-media-1284486_1280.jpg" alt="Redes sociales">
+                <p>Redes sociales</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://cdn.pixabay.com/photo/2015/05/31/10/55/man-791049_1280.jpg" alt="Streaming">
+                <p>Streaming y videos</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Ejemplos -->
+    <section>
+
+        <h2>5 Ejemplos de plataformas</h2>
+
+        <!-- Ejemplo 1 -->
+        <div class="ejemplo">
+
+            <h3>1. YouTube</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>YouTube</strong> es una plataforma para crear, subir y ver videos. Permite compartir contenido educativo, musical, entretenimiento y transmisiones en vivo.
+                    </p>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 2 -->
+        <div class="ejemplo">
+
+            <h3>2. Twitch</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Twitch</strong> es una plataforma enfocada en transmisiones en vivo, especialmente videojuegos, donde los usuarios interactúan mediante chats en tiempo real.
+                    </p>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Twitch_logo_2019.svg" alt="Twitch">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 3 -->
+        <div class="ejemplo">
+
+            <h3>3. TikTok</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>TikTok</strong> permite crear y compartir videos cortos con música, filtros y efectos especiales para entretener e interactuar con otros usuarios.
+                    </p>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/TikTok_logo.svg" alt="TikTok">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 4 -->
+        <div class="ejemplo">
+
+            <h3>4. Discord</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Discord</strong> es una plataforma de comunicación que combina chats, llamadas y comunidades para interactuar mientras se juega o se comparte contenido.
+                    </p>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Discord_logo.svg" alt="Discord">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 5 -->
+        <div class="ejemplo">
+
+            <h3>5. Canva</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Canva</strong> es una plataforma de diseño gráfico que permite crear presentaciones, imágenes, videos y publicaciones de manera sencilla y colaborativa.
+                    </p>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg" alt="Canva">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>Página informativa sobre plataformas de creación de contenido e interactividad | 2026</p>
+
+</footer>
+
+</body>
+</html>
